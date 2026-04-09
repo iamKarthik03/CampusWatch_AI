@@ -1,0 +1,18 @@
+# FRONTEND
+frontend/node_modules/
+frontend/react-project/node_modules/
+frontend/react-project/.env
+frontend/react-project/dist
+frontend/package.json
+frontend/package-lock.json
+frontend/.vscode/
+
+# BACKEND
+backend/*.pt
+backend/serviceAccountKey.json
+backend/__pycache__/
+backend/*.pyc
+
+# GENERAL
+.env
+.DS_Store
